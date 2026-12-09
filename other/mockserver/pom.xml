@@ -15,15 +15,15 @@
     <artifactId>mockserver</artifactId>
 
     <properties>
-        <spring.boot.version>3.1.4</spring.boot.version>
+        <spring.boot.version>3.5.12</spring.boot.version>
         <spring.oxm.version>6.0.12</spring.oxm.version>
         <spring.test.version>6.0.0</spring.test.version>
         <spring.security.test.version>4.2.3.RELEASE</spring.security.test.version>
         <jackson.version>2.8.9</jackson.version>
         <lombok.version>1.18.30</lombok.version>
         <logback.version>1.2.3</logback.version>
-        <guava.version>31.1-jre</guava.version>
-        <junit.version>4.12</junit.version>
+        <guava.version>33.7.2-jre</guava.version>
+        <junit.version>4.13.1</junit.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <maven.javadoc.skip>true</maven.javadoc.skip>
         <spring.boot.maven.version>3.0.1</spring.boot.maven.version>
